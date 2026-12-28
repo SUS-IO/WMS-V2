@@ -1,7 +1,7 @@
 
 export const CONFIG = {
-  SUPABASE_URL: 'https://mltkajgzhlffxudkkyam.supabase.co',
-  SUPABASE_ANON_KEY: 'sb_publishable_BlXZUbWioyL0JQJ694pHtg_O0M1T6xg',
+  SUPABASE_URL: 'https://uapokujxttcphkuftkzc.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_DATxe_3YpWMCHvI5Wy1W8g_LvH2IA_S',
   APP_NAME: 'WMS',
   APP_FULL_NAME: 'Workshop Management System',
 
