@@ -5,8 +5,8 @@
 //  Row Level Security rules in /supabase/03_security.sql.
 // ---------------------------------------------------------------
 export const CONFIG = {
-  SUPABASE_URL: 'https://YOUR-PROJECT-REF.supabase.co',
-  SUPABASE_ANON_KEY: 'YOUR-SUPABASE-ANON-KEY',
+  SUPABASE_URL: 'https://uapokujxttcphkuftkzc.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_DATxe_3YpWMCHvI5Wy1W8g_LvH2IA_S',
   APP_NAME: 'WMS',
   APP_FULL_NAME: 'Workshop Management System',
   // Name of the edge function used by the admin to create / manage logins
